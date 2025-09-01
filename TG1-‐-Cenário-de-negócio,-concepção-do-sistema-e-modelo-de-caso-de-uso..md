@@ -1,11 +1,13 @@
 **Cenário de Negócio / Concepção**
 
 **Problema ou oportunidade percebida:** Muitas pessoas não têm acesso fácil a informações sobre eventos culturais próximos, como shows, exposições, feiras, peças de teatro e workshops, perdendo oportunidades de lazer e aprendizado cultural. Ao mesmo tempo que muitos eventos passam despercebidos por falta de divulgação.
-Justificativa para a demanda:
- Um aplicativo que centraliza e organiza eventos culturais facilita a descoberta, aumenta a participação do público e ajuda organizadores e os artistas a divulgarem seus eventos de maneira eficiente.
-Descrição sucinta do produto de software:
- O aplicativo será um aplicativo mobile/web que lista eventos culturais próximos, permitindo busca por tipo de evento, localização, data, preço (se houver) e popularidade. O usuário pode marcar presença, salvar eventos favoritos e receber notificações de eventos futuros.
-Clientes, usuários e demais envolvidos/impactados:
+
+**Justificativa para a demanda:** Um aplicativo que centraliza e organiza eventos culturais facilita a descoberta, aumenta a participação do público e ajuda organizadores e os artistas a divulgarem seus eventos de maneira eficiente.
+
+**Descrição sucinta do produto de software:** O aplicativo será um aplicativo mobile/web que lista eventos culturais próximos, permitindo busca por tipo de evento, localização, data, preço (se houver) e popularidade. O usuário pode marcar presença, salvar eventos favoritos e receber notificações de eventos futuros.
+
+
+**Clientes, usuários e demais envolvidos/impactados:**
 Usuários: Pessoas interessadas em cultura e lazer.
 
 
