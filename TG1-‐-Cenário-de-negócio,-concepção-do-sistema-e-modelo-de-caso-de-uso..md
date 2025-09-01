@@ -1,4 +1,4 @@
-# **Cenário de Negócio / Concepção**
+![alt](url)# **Cenário de Negócio / Concepção**
 
 ## **Problema ou oportunidade percebida:** 
 Muitas pessoas não têm acesso fácil a informações sobre eventos culturais próximos, como shows, exposições, feiras, peças de teatro e workshops, perdendo oportunidades de lazer e aprendizado cultural. Ao mesmo tempo que muitos eventos passam despercebidos por falta de divulgação.
@@ -55,4 +55,6 @@ Gestão de usuários e eventos, moderação de conteúdo.
 ### **Administrador**
 - Gerenciar usuários/eventos
 - Gerar relatórios
+
+<img width="819" height="629" alt="Caso de Uso" src="https://github.com/user-attachments/assets/c99f67ac-7983-4304-bb4b-57b146d1c9b2" />
 
