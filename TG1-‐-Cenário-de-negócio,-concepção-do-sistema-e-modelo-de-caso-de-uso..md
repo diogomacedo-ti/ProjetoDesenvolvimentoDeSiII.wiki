@@ -1,4 +1,4 @@
-Cenário de Negócio / Concepção
+**Cenário de Negócio / Concepção**
 Problema ou oportunidade percebida:
  Muitas pessoas não têm acesso fácil a informações sobre eventos culturais próximos, como shows, exposições, feiras, peças de teatro e workshops, perdendo oportunidades de lazer e aprendizado cultural. Ao mesmo tempo que muitos eventos passam despercebidos por falta de divulgação.
 Justificativa para a demanda:
@@ -26,5 +26,4 @@ Sistema confiável de notificações.
 
 
 Tempo de resposta rápido e compatibilidade com dispositivos móveis.
-
 
