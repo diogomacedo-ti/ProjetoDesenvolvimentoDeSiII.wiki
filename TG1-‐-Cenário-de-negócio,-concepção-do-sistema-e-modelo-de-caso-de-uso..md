@@ -29,3 +29,30 @@ Gestão de usuários e eventos, moderação de conteúdo.
 - Geolocalização precisa para encontrar eventos próximos.
 - Sistema confiável de notificações.
 - Tempo de resposta rápido e compatibilidade com dispositivos móveis.
+
+---
+
+# **Diagrama de Caso de Uso UML**
+
+## **Atores:**
+- Usuário
+- Organizador
+- Administrador
+
+## **Casos de uso:**
+
+### **Usuário**
+- Buscar eventos
+- Marcar presença
+- Salvar evento
+- Avaliar evento
+
+### **Organizador**
+- Cadastrar evento
+- Editar/Cancelar evento
+- Consultar estatísticas
+
+### **Administrador**
+- Gerenciar usuários/eventos
+- Gerar relatórios
+
