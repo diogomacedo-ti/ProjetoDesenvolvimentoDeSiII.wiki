@@ -1,0 +1,1 @@
+A ideia do projeto é criar um aplicativo mobile/web para descobrir eventos culturais de forma simples e centralizada. Hoje em dia, muita gente perde a chance de participar de shows, peças de teatro, exposições, feiras e workshops porque as informações ficam espalhadas ou passam despercebidas.
