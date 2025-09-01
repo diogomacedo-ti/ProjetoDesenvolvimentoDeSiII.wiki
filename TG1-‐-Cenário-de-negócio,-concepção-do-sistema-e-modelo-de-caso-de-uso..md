@@ -1,6 +1,6 @@
 **Cenário de Negócio / Concepção**
-Problema ou oportunidade percebida:
- Muitas pessoas não têm acesso fácil a informações sobre eventos culturais próximos, como shows, exposições, feiras, peças de teatro e workshops, perdendo oportunidades de lazer e aprendizado cultural. Ao mesmo tempo que muitos eventos passam despercebidos por falta de divulgação.
+
+**Problema ou oportunidade percebida:** Muitas pessoas não têm acesso fácil a informações sobre eventos culturais próximos, como shows, exposições, feiras, peças de teatro e workshops, perdendo oportunidades de lazer e aprendizado cultural. Ao mesmo tempo que muitos eventos passam despercebidos por falta de divulgação.
 Justificativa para a demanda:
  Um aplicativo que centraliza e organiza eventos culturais facilita a descoberta, aumenta a participação do público e ajuda organizadores e os artistas a divulgarem seus eventos de maneira eficiente.
 Descrição sucinta do produto de software:
